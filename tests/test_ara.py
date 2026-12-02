@@ -549,7 +549,8 @@ class HTMLReportTest(unittest.TestCase):
     def test_missing_name_and_report_block_are_embedded(self):
         d = self.data(self.html([ra(name=None)]))
         self.assertIsNone(d["role_assignments"][0]["principal_name"])
-        self.assertEqual(d["report"]["high_privilege_roles"], ["Owner", "User Access Administrator", "Role Based Access Control Administrator"])
+        self.assertEqual(d["report"]["high_privilege_roles"], ["Owner", "Contributor", "User Access Administrator", "Role Based Access Control Administrator",
+                                                             "Reservations Administrator"])
     def test_report_block_carries_stopped(self):
         for kw, stopped in (({"stopped": True}, True), ({"interrupted": True}, True), ({}, False)):
             self.assertEqual(self.data(self.html([ra()], **kw))["report"]["stopped"], stopped, kw)

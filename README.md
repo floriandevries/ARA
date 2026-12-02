@@ -92,7 +92,7 @@ The report is one HTML file with no network requests. It opens in any browser. F
 - Light and dark theme. It follows your system setting and has a toggle.
 - A print layout that prints the table without the controls.
 
-High privilege means the roles Owner, User Access Administrator and Role Based Access Control Administrator.
+High privilege means the roles Microsoft lists as [privileged administrator roles](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles#privileged): Owner, Contributor, User Access Administrator, Role Based Access Control Administrator and Reservations Administrator.
 
 `Unknown` means the principal was not found in the directory: deleted, or not visible to the account that ran the scan.
 

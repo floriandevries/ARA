@@ -92,7 +92,9 @@ class ARAConfig:
     
     ASSIGNMENT_TYPES = ("Active permanent", "Active time-bound", "Eligible permanent", "Eligible time-bound", "Active")
     PRINCIPAL_TYPES = ("User", "Group", "ServicePrincipal", "ManagedIdentity", "ForeignGroup", "Device")
-    HIGH_PRIVILEGE_ROLES = ("Owner", "User Access Administrator", "Role Based Access Control Administrator")
+    # Privileged administrator roles per https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles#privileged
+    HIGH_PRIVILEGE_ROLES = ("Owner", "Contributor", "User Access Administrator", "Role Based Access Control Administrator",
+                            "Reservations Administrator")
 
     # Scan depth levels
     DEPTH_MANAGEMENT_GROUPS = 'management-groups'
